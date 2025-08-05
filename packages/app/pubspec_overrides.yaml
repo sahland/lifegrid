@@ -1,0 +1,12 @@
+# melos_managed_dependency_overrides: onboarding,uikit,theme,storage,life_tracker
+dependency_overrides:
+  life_tracker:
+    path: ../features/life_tracker
+  onboarding:
+    path: ../features/onborading
+  storage:
+    path: ../shared/storage
+  theme:
+    path: ../shared/theme
+  uikit:
+    path: ../shared/uikit

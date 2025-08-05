@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/packages/app/melos_app.iml" filepath="$PROJECT_DIR$/packages/app/melos_app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/features/life_tracker/melos_life_tracker.iml" filepath="$PROJECT_DIR$/packages/features/life_tracker/melos_life_tracker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/features/onborading/melos_onboarding.iml" filepath="$PROJECT_DIR$/packages/features/onborading/melos_onboarding.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/shared/storage/melos_storage.iml" filepath="$PROJECT_DIR$/packages/shared/storage/melos_storage.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/shared/theme/melos_theme.iml" filepath="$PROJECT_DIR$/packages/shared/theme/melos_theme.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/shared/uikit/melos_uikit.iml" filepath="$PROJECT_DIR$/packages/shared/uikit/melos_uikit.iml" />
+      <module fileurl="file://$PROJECT_DIR$/melos_lifegrid_workspace.iml" filepath="$PROJECT_DIR$/melos_lifegrid_workspace.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,8 @@
+name: lifegrid_workspace
+
+packages:
+  - packages/**
+
+command:
+  bootstrap:
+    runPubGetInParallel: false
